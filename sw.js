@@ -1,4 +1,4 @@
-const CACHE = 'daily-recovery-v1';
+const CACHE = 'daily-recovery-v2';
 const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
